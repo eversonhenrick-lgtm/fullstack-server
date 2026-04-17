@@ -1,0 +1,15 @@
+<input placeholder="Digite seu cpf" type="text">
+<button onclick="buscarCEP()">Buscar</button>
+<div>{{Mudar}}</div>
+
+<script src="lib-nr.js"></script>
+
+<script>
+    async function buscarCEP() { 
+    
+    const cep = document.querySelector("input").value
+    const dados = await pegaCep(cep)
+    console.log("cep aqui", dados)
+    
+    }
+</script>
